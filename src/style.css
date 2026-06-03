@@ -1,0 +1,117 @@
+/* ---------- Fonts ---------- */
+
+@font-face {
+  font-family: "Munro";
+  src: url("./assets/fonts/munro.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Munro Narrow";
+  src: url("./assets/fonts/munro-narrow.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Munro Small";
+  src: url("./assets/fonts/munro-small.ttf") format("truetype");
+  font-display: swap;
+}
+
+/* ---------- Theme Vars ---------- */
+
+:root {
+  --ui-font: "Munro", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  --ui-font-narrow: "Munro Narrow", var(--ui-font);
+  --ui-font-small: "Munro Small", var(--ui-font);
+
+  /* Defaults (will be overridden by applySeasonTheme) */
+  --bg: #f6f0df;
+  --panel: #f3e8cc;
+  --border: #4a3728;
+  --border2: #c9b48a;
+  --shadow: rgba(0, 0, 0, 0.18);
+  --accent: #6f9b7a;
+  --text: #2b241e;
+
+  /* Quality-of-life */
+  --radius: 10px;
+  --focus: 0 0 0 3px rgba(255, 255, 255, 0.65), 0 0 0 6px rgba(0, 0, 0, 0.22);
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--ui-font);
+  text-rendering: geometricPrecision;
+}
+
+/* ---------- Small Reset / Consistency ---------- */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+a {
+  color: inherit;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  background: none;
+  border: none;
+}
+
+/* Prevent iOS/Chrome oddness (still fine on desktop) */
+button,
+a,
+input,
+select {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Nice selection color */
+::selection {
+  background: rgba(0, 0, 0, 0.12);
+}
+
+/* ---------- Common UI Feel ---------- */
+
+h1, h2, h3 {
+  font-family: var(--ui-font-narrow);
+  letter-spacing: 0.10em;
+}
+
+.smallText {
+  font-family: var(--ui-font-small);
+}
+
+:focus-visible {
+  outline: none;
+  box-shadow: var(--focus);
+  border-radius: var(--radius);
+}
+
+/* Optional: makes motion feel less jarring */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

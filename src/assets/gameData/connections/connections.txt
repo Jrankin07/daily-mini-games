@@ -1,0 +1,34 @@
+1 1 GROUP Love | adore, cherish, like, worship
+1 2 GROUP Things In Toronto  | Stingray, Art, Todd, Rogers
+1 3 GROUP Green Things In Your Room  | pickles, pear, pillow, marker
+1 4 GROUP First Word Of Movies We've Seen Together  | glass, usual, monster, dodgeball
+
+2 1 GROUP Monster High Characters | body, wolf, bat, mummy
+2 2 GROUP Painting  | oil, acrylic, fresco, watercolor
+2 3 GROUP Minecraft  | Iron, Wheat, Milk, Egg
+2 4 GROUP Queen's Residense with the first letter changed | Grant, Darkness, Van Righ, Reggett
+
+3 1 GROUP Animals | dog, cat, horse, sheep
+3 2 GROUP Colors  | red, blue, green, yellow
+3 3 GROUP Tools   | hammer, saw, drill, wrench
+3 4 GROUP Drinks  | tea, coffee, soda, water
+
+4 1 GROUP Animals | dog, cat, horse, sheep
+4 2 GROUP Colors  | red, blue, green, yellow
+4 3 GROUP Tools   | hammer, saw, drill, wrench
+4 4 GROUP Drinks  | tea, coffee, soda, water
+
+5 1 GROUP Animals | dog, cat, horse, sheep
+5 2 GROUP Colors  | red, blue, green, yellow
+5 3 GROUP Tools   | hammer, saw, drill, wrench
+5 4 GROUP Drinks  | tea, coffee, soda, water
+
+6 1 GROUP Animals | dog, cat, horse, sheep
+6 2 GROUP Colors  | red, blue, green, yellow
+6 3 GROUP Tools   | hammer, saw, drill, wrench
+6 4 GROUP Drinks  | tea, coffee, soda, water
+
+7 1 GROUP Animals | dog, cat, horse, sheep
+7 2 GROUP Colors  | red, blue, green, yellow
+7 3 GROUP Tools   | hammer, saw, drill, wrench
+7 4 GROUP Drinks  | tea, coffee, soda, water

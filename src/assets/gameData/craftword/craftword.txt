@@ -1,0 +1,48 @@
+1 1 Q love, pear
+1 1 A # (4)
+1 2 Q seal, water
+1 2 A # (5)
+1 3 Q nat, josh
+1 3 A # (6)
+
+2 1 Q pan, cake
+2 1 A # (3)
+2 2 Q made, down
+2 2 A # (5)
+2 3 Q heart, you
+2 3 A # (7)
+
+3 1 Q walk, glass
+3 1 A # (7)
+3 2 Q tik, scroll
+3 2 A # (7)
+3 3 Q clothes, icon
+3 3 A # (6)
+
+4 1 Q new, old
+4 1 A # (7)
+4 2 Q left, right
+4 2 A # (7)
+4 3 Q up, down
+4 3 A # (6)
+
+5 1 Q south, point
+5 1 A # (7)
+5 2 Q red, hair
+5 2 A # (7)
+5 3 Q pretty, smile
+5 3 A # (6)
+
+6 1 Q sleep, deep
+6 1 A # (7)
+6 2 Q sing, well
+6 2 A # (7)
+6 3 Q lint, roll
+6 3 A # (6)
+
+7 1 Q smart, strong
+7 1 A # (7)
+7 2 Q fast, power
+7 2 A # (7)
+7 3 Q wise, help
+7 3 A # (6)
